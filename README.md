@@ -30,4 +30,6 @@ This is not a station that measures the future. It is a window onto what is comi
 
 **[Download CoreWeather](https://github.com/stanochillart/CoreWeather/releases/download/v1.6/CoreWeather-1.6.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

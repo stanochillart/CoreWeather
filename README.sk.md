@@ -30,4 +30,6 @@ Nie je to stanica, ktorá zmeria budúcnosť. Je to okno do toho, čo sa k tebe 
 
 **[Stiahnuť CoreWeather](https://github.com/stanochillart/CoreWeather/releases/download/v1.6/CoreWeather-1.6.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
